@@ -1,0 +1,28 @@
+# --- Simulation Tools (ModelSim, Questa, VCS) ---
+work/
+rtl_work/
+*.wlf
+*.vstmf
+*.db
+*.log
+*.vsim.dbg
+vsim.wlf
+transcript
+_info
+_lib*
+*.qdb
+*.qpg
+*.qtl
+_opt_lock
+
+# --- Build & Compiled files ---
+*.o
+*.obj
+*.out
+compile.log
+modelsim.ini
+
+# --- OS & IDE ---
+.vscode/
+.DS_Store
+Thumbs.db
