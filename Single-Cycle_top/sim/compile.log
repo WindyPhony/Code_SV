@@ -1,0 +1,15 @@
+Questa Intel Starter FPGA Edition-64 vlog 2024.3 Compiler 2024.09 Sep 10 2024
+Start time: 12:32:17 on Mar 19,2026
+vlog -f compile.f 
+-- Compiling module cpu
+-- Compiling module regfile
+-- Compiling module imm_gen
+-- Compiling module control
+-- Compiling module alu_control
+-- Compiling module alu
+-- Compiling module test_bench
+
+Top level modules:
+	test_bench
+End time: 12:32:17 on Mar 19,2026, Elapsed time: 0:00:00
+Errors: 0, Warnings: 0

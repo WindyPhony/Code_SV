@@ -1,0 +1,203 @@
+m255
+K4
+z2
+!s12c _opt
+Z0 !s99 nomlopt
+!s11f vlog 2024.3 2024.09, Sep 10 2024
+13
+!s112 1.1
+!i10d 8192
+!i10e 25
+!i10f 100
+cModel Technology
+Z1 d/home/windyphony/Documents/RISC-V/Code_SV/Single-Cycle_top/sim
+T_opt
+!s110 1773898149
+VMmV:bV74QWhaNcok0c`HS2
+04 10 4 work test_bench fast 0
+=1-000ae431a4f1-69bb89a5-8958e-67ac
+R0
+!s12f OEM100
+!s12b OEM100
+!s124 OEM10U7 
+!s135 nogc
+o-quiet -auto_acc_if_foreign -work work -debugdb +acc
+Z2 tCvgOpt 0
+n@_opt
+OL;O;2024.3;79
+R1
+valu
+Z3 2../rtl/cpu.sv|../../regfile/rtl/regfile.sv|../../imm_gen/rtl/imm_gen.sv|../../control_unit/rtl/control.sv|../../alu_control/rtl/alu_control.sv|../../alu/rtl/alu.sv|../tb/test_bench.sv
+Z4 DXx6 sv_std 3 std 0 22 9oUSJO;AeEaW`l:M@^WG92
+Z5 !s110 1773898337
+!i10b 1
+!s100 HLga>GCk4dzT?;68X8R3h2
+I:J9:kQaCTzT?Bb53<7VJ82
+S1
+R1
+w1773671205
+8../../alu/rtl/alu.sv
+F../../alu/rtl/alu.sv
+!i122 2
+L0 1 26
+Z6 VDg1SIo80bB@j0V0VzS_@n1
+Z7 OL;L;2024.3;79
+r1
+!s85 0
+31
+Z8 !s108 1773898337.000000
+!s107 ../tb/test_bench.sv|../../alu/rtl/alu.sv|../../alu_control/rtl/alu_control.sv|../../control_unit/rtl/control.sv|../../imm_gen/rtl/imm_gen.sv|../../regfile/rtl/regfile.sv|../rtl/cpu.sv|
+Z9 !s90 -f|compile.f|
+!i113 0
+Z10 o-L mtiAvm -L mtiRnm -L mtiOvm -L mtiUvm -L mtiUPF -L infact
+R2
+valu_control
+R3
+R4
+R5
+!i10b 1
+!s100 Cbh6RmRjlKaSA<@zBM?Xd2
+IN2>fPm5eVBAzbm7PkjRR11
+S1
+R1
+w1773887071
+8../../alu_control/rtl/alu_control.sv
+F../../alu_control/rtl/alu_control.sv
+!i122 2
+L0 1 30
+R6
+R7
+r1
+!s85 0
+31
+R8
+Z11 !s107 ../tb/test_bench.sv|../../alu/rtl/alu.sv|../../alu_control/rtl/alu_control.sv|../../control_unit/rtl/control.sv|../../imm_gen/rtl/imm_gen.sv|../../regfile/rtl/regfile.sv|../rtl/cpu.sv|
+R9
+!i113 0
+R10
+R2
+vcontrol
+R3
+R4
+R5
+!i10b 1
+!s100 iZ9R^>YMjGWN]5n6WgIHM1
+ITSW=hZKRS2fcKkBmeidNU2
+S1
+R1
+w1773882173
+8../../control_unit/rtl/control.sv
+F../../control_unit/rtl/control.sv
+!i122 2
+L0 1 57
+R6
+R7
+r1
+!s85 0
+31
+R8
+R11
+R9
+!i113 0
+R10
+R2
+vcpu
+R3
+R4
+R5
+!i10b 1
+!s100 zT@>V3z@LT:B`hcHakPX40
+I42:Tf:[@9i53PCC_:U9lj1
+S1
+R1
+w1773898139
+8../rtl/cpu.sv
+F../rtl/cpu.sv
+!i122 2
+L0 1 118
+R6
+R7
+r1
+!s85 0
+31
+R8
+R11
+R9
+!i113 0
+R10
+R2
+vimm_gen
+R3
+R4
+R5
+!i10b 1
+!s100 LPeRSkaj0j^JYMgE214RV3
+ICRTnnCZWY^DD6N2D=Wo5m1
+S1
+R1
+w1773734248
+8../../imm_gen/rtl/imm_gen.sv
+F../../imm_gen/rtl/imm_gen.sv
+!i122 2
+L0 1 17
+R6
+R7
+r1
+!s85 0
+31
+R8
+R11
+R9
+!i113 0
+R10
+R2
+vregfile
+R3
+R4
+R5
+!i10b 1
+!s100 aR:W@mNYjUPAVjIj][lV43
+IgE<7XJAQKY84hTh<_Vl:[1
+S1
+R1
+w1773644659
+8../../regfile/rtl/regfile.sv
+F../../regfile/rtl/regfile.sv
+!i122 2
+L0 1 28
+R6
+R7
+r1
+!s85 0
+31
+R8
+R11
+R9
+!i113 0
+R10
+R2
+vtest_bench
+R3
+R4
+R5
+!i10b 1
+!s100 P]SDz12^L_QL5oAVea@Ab2
+I4?ZCAZ_J7P6gjd>g>kL1l0
+S1
+R1
+w1773893855
+8../tb/test_bench.sv
+F../tb/test_bench.sv
+!i122 2
+L0 3 153
+R6
+R7
+r1
+!s85 0
+31
+R8
+R11
+R9
+!i113 0
+R10
+R2
